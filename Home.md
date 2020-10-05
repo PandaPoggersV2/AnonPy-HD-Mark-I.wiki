@@ -1,0 +1,2 @@
+Welcome to the AnonPy-HD-Mark-I wiki!
+This was created by Connor the Founder of AnonPy and ment for something to boost his career goal to be a Government Hacker! This is only aloud to be used for Non-Profit. You must follow the DirectLicence or this will be used as a Non Permission use which if not followed can be a Warning or could be Sued. This project uses a Drone, Raspberry Pi 4 B (4GB), PANDA Wireless 300Mbp/s WiFi USB, a 10000mAh OffBrand Battery Pack and more! All parts links and prices will be stated in the Parts.md file! Warning: Prices may change.
